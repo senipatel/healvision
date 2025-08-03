@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "574252906473",
+    "project_id": "healvision-2977d",
+    "storage_bucket": "healvision-2977d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:574252906473:android:ff772e8713d64914e37d78",
+        "android_client_info": {
+          "package_name": "com.example.healvision"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXyRkd2JPcvYC9L1ncWFR0QZkv0scJq_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
