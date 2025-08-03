@@ -51,8 +51,6 @@ class SignUpPage extends StatelessWidget {
                 isPassword: true,
               ),
 
-              _buildInputField(Icons.phone, "******", label: "Contact No."),
-
               const SizedBox(height: 30),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
